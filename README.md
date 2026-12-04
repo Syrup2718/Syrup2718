@@ -22,13 +22,13 @@ I'm still learning and improving, so feel free to explore!
 <p align="center">
   <img
     align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syrup2718&layout=donut&langs_count=6&hide_title=true&theme=buefy&bg_color=00000000&text_color=9575B2&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Syrup2718&layout=donut&langs_count=6&hide_title=true&theme=buefy&bg_color=00000000&text_color=9575B2&hide_border=true"
     height="210"
     alt="Top 6 Languages"
   />
   <img
     align="center"
-    src="https://github-readme-stats.vercel.app/api?username=Syrup2718&show_icons=true&hide_title=true&line_height=30&theme=buefy&bg_color=00000000&text_color=9575B2&icon_color=C5A3E0&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=Syrup2718&show_icons=true&hide_title=true&line_height=30&theme=buefy&bg_color=00000000&text_color=9575B2&icon_color=C5A3E0&hide_border=true"
     height="210"
     alt="GitHub Stats"
   />
