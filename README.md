@@ -2,7 +2,7 @@
 Hello guys, my name is Syrup.  
 This is where I share some of the projects I’ve been working on.  
 I'm Interested in AI, cybersecurity and Robotic.  
-I'm still learning and improving, so feel free to explore! 
+I'm still learning and improving, so feel free to explore!  
 If I've made any mistakes or if there's anything I could do better, I'd really appreciate your feedback and suggestions.><
  
 ![](https://raw.githubusercontent.com/Syrup2718/Syrup2718/output/github-contribution-grid-snake.svg)
